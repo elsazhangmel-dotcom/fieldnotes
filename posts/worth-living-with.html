@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Worth living with — Elsa Zhang</title>
+    <meta name="description" content="Someone can demonstrate what a system does in an afternoon. The person who has to run it afterward carries a harder task." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script>
+      (() => {
+        let saved = null;
+        try {
+          saved = localStorage.getItem("elsa-theme");
+        } catch {}
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved || (prefersDark ? "dark" : "light")
+        );
+      })();
+    </script>
+  </head>
+  <body>
+    <nav class="site-nav" aria-label="Primary">
+      <div class="brand-group">
+        <a href="../index.html">Elsa Zhang</a>
+        <span class="sep">/</span>
+        <a class="writing-crumb" href="../index.html#writing">Writing</a>
+      </div>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="../about.html">About</a>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme"></button>
+      </div>
+    </nav>
+
+    <article class="wrap">
+      <h1>Worth living with</h1>
+      <p class="post-meta">January 1, 2027 · 2 minute read</p>
+      <div class="prose">
+        <p>
+          Enterprise operations teams live in a different world from revenue teams, which sounds
+          painfully obvious, and yet I don’t think it gets nearly enough consideration in how AI
+          gets sold, built, or rolled out.
+        </p>
+        <p>
+          I spent some years in finance operations, sat in meetings where an operational risk event
+          carried an actual dollar loss attached to it. When things went well, it was business as
+          usual, when things went wrong, there were controls, meetings, and on occasion, a name. It
+          was other people’s money, after all.
+        </p>
+        <p>
+          Business as usual, as it turns out, is something people make. Spend long enough in that
+          kind of environment and you develop what I’d call a fairly rational preference for things
+          that already work.
+        </p>
+        <p>
+          I think this explains a good deal of the apparent resistance to AI adoption. Someone can
+          demonstrate what a system does in an afternoon. The person who has to run it afterward
+          carries a harder task, working out what happens to them, their team, their business, the
+          day it doesn’t do what it was shown to do.
+        </p>
+        <p>
+          I’ve been increasingly interested in what actually closes that gap.
+        </p>
+        <p>
+          A system that can be rolled back in minutes is a far easier proposition than one that
+          needs a steering committee to unwind. Being upfront about known limitations gives people
+          something concrete to weigh, rather than a promise to simply take on faith. And having the
+          people who can actually fix something be reachable when it breaks builds a different kind
+          of confidence, one that holds up well after the room has emptied.
+        </p>
+        <p>
+          We talk a great deal about organisational readiness for AI. I wonder whether we examine
+          the readiness of those asking organisations to adopt it with quite the same rigour.
+          Perhaps a truer measure of a product team’s work lies in making the technology worth
+          living with, and people behind it worth relying on, steadily, and for as long as it takes.
+          That’s a quieter ambition than most of what appears on a roadmap, but it’s the one I’d
+          want a customer to actually feel.
+        </p>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <a href="../index.html#writing">← Writing</a>
+    </footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
